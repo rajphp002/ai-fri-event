@@ -1,0 +1,41 @@
+# Decide after reading the problem statement.
+# Uncomment only what the problem needs, then:
+#   pip install -r requirements.txt -r requirements-optional.txt
+
+# Agents need MCP tools (see the MCP rule in CLAUDE.md)
+# fastmcp
+# langchain-mcp-adapters
+
+# Search over documents or a knowledge base
+# chromadb
+# rank-bm25
+
+# Relationships matter: dependencies, networks, impact analysis
+# networkx
+
+# File uploads through the API
+# python-multipart
+
+# PDF input
+# pypdf
+
+# Word input
+# python-docx
+
+# Excel or CSV analysis
+# pandas
+# openpyxl
+
+# Image input for vision models
+# pillow
+
+# Personal or sensitive data
+# presidio-analyzer
+# presidio-anonymizer
+
+# Scheduled or recurring jobs
+# apscheduler
+
+# Tracing UI, only if time allows
+# arize-phoenix
+# openinference-instrumentation-langchain

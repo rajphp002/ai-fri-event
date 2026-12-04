@@ -1,0 +1,14 @@
+# Core: needed whatever the problem is.
+# Problem-specific packages are in requirements-optional.txt.
+fastapi
+uvicorn[standard]
+pydantic>=2
+python-dotenv
+httpx
+truststore
+langchain
+langchain-openai
+langgraph
+langgraph-checkpoint-sqlite
+sse-starlette
+pytest

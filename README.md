@@ -1,4 +1,4 @@
-# AI Challenge Starter
+# ai-fri-event
 
 ## Setup
     python3 -m venv .venv
@@ -13,4 +13,6 @@
 
 ## At the event
 Paste the problem into docs/PROBLEM.md, then follow docs/PROMPTS.md (prompt 1 starts HACKATHON_PROMPT.md).
-# ai-fri-event
+
+## Public copy
+Set LLM_API_KEY and LLM_BASE_URL in .env, and put your model IDs in backend/llm/registry.py.
